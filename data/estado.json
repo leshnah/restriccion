@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "condicion": "desconocido",
   "digitos_catalitico": null,
   "catalitico_confiable": false,
   "digitos_detectados": [],
   "pdf_url": null,
-  "actualizado_utc": "2026-11-28T22:19:03Z",
+  "actualizado_utc": "2026-11-29T08:59:19Z",
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "mensaje": "✅ sábado 28 de noviembre: circulas (fin de semana)."
+  "mensaje": "✅ domingo 29 de noviembre: circulas (fin de semana)."
 }
