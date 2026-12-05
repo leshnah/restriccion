@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "condicion": "desconocido",
   "digitos_catalitico": null,
   "catalitico_confiable": false,
   "digitos_detectados": [],
   "pdf_url": null,
-  "actualizado_utc": "2026-12-04T22:56:09Z",
+  "actualizado_utc": "2026-12-05T09:26:00Z",
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "mensaje": "✅ viernes 4 de diciembre: circulas (fuera de temporada)."
+  "mensaje": "✅ sábado 5 de diciembre: circulas (fin de semana)."
 }
