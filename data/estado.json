@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "condicion": "desconocido",
   "digitos_catalitico": null,
   "catalitico_confiable": false,
   "digitos_detectados": [],
   "pdf_url": null,
-  "actualizado_utc": "2026-12-07T23:56:03Z",
+  "actualizado_utc": "2026-12-08T04:44:53Z",
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "mensaje": "✅ lunes 7 de diciembre: circulas (fuera de temporada)."
+  "mensaje": "✅ martes 8 de diciembre: circulas (fuera de temporada)."
 }
