@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "condicion": "desconocido",
   "digitos_catalitico": null,
   "catalitico_confiable": false,
   "digitos_detectados": [],
   "pdf_url": null,
-  "actualizado_utc": "2026-12-16T22:50:40Z",
+  "actualizado_utc": "2026-12-17T07:30:04Z",
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "mensaje": "✅ miércoles 16 de diciembre: circulas (fuera de temporada)."
+  "mensaje": "✅ jueves 17 de diciembre: circulas (fuera de temporada)."
 }
