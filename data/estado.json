@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "condicion": "desconocido",
   "digitos_catalitico": null,
   "catalitico_confiable": false,
   "digitos_detectados": [],
   "pdf_url": null,
-  "actualizado_utc": "2026-12-31T21:40:17Z",
+  "actualizado_utc": "2027-01-01T08:40:27Z",
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "mensaje": "✅ jueves 31 de diciembre: circulas (fuera de temporada)."
+  "mensaje": "✅ viernes 1 de enero: circulas (fuera de temporada)."
 }
