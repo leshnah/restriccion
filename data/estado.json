@@ -1,12 +1,12 @@
 {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "condicion": "desconocido",
   "digitos_catalitico": null,
   "catalitico_confiable": false,
   "digitos_detectados": [],
   "pdf_url": null,
-  "actualizado_utc": "2027-01-01T21:54:46Z",
+  "actualizado_utc": "2027-01-02T07:59:49Z",
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "mensaje": "✅ viernes 1 de enero: circulas (fuera de temporada)."
+  "mensaje": "✅ sábado 2 de enero: circulas (fin de semana)."
 }
